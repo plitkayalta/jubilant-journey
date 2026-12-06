@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yalta-plitochnik.ru/sitemap.xml
